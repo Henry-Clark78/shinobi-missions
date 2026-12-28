@@ -1,0 +1,85 @@
+plugins {
+    id 'fabric-loom' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        shinobi_missions {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+
+    testImplementation platform('org.junit:junit-bom:5.12.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+test {
+    useJUnitPlatform()
+}
+
+tasks.register('backgroundPack', Zip) {
+    archiveFileName = 'shinobi-missions-background-1.21.11.zip'
+    destinationDirectory = layout.buildDirectory.dir('distributions')
+    from('background-pack/pack.mcmeta')
+    from('src/main/resources') {
+        include 'assets/shinobi_missions/textures/gui/mission_scroll.png'
+    }
+}
+
+assemble.dependsOn backgroundPack
+
+// Opt in to the real Minecraft client tests with -PclientTests.
+if (project.hasProperty('clientTests')) {
+    fabricApi {
+        configureTests {
+            createSourceSet = true
+            modId = 'shinobi_missions_test'
+            enableGameTests = false
+            enableClientGameTests = true
+            eula = false
+        }
+    }
+    tasks.matching { it.name == 'runClientGameTest' }.configureEach {
+        dependsOn backgroundPack
+        doFirst {
+            project.copy {
+                from tasks.backgroundPack.archiveFile
+                into layout.buildDirectory.dir('run/clientGameTest/resourcepacks')
+            }
+        }
+    }
+}
