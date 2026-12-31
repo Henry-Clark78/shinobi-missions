@@ -2,9 +2,10 @@
 
 当前整合包使用 Minecraft Java 1.21.1、NeoForge 21.1.268 和 Java 21。
 
-- [下载最新版整合包](https://github.com/Henry-Clark78/shinobi-missions/releases/download/test1-neoforge-sounds-1.0.0/test1-shinobi-sounds-1.0.0.mrpack)
+- [下载最新版整合包](artifacts/test1-shinobi-sounds-1.0.0.mrpack)
 - [天照与飞雷神音效实机录像](media/shinobi-skill-audio-demo.mp4)
-- [全部安装包、历史版本、录像与截图](https://github.com/Henry-Clark78/shinobi-missions/releases/tag/test1-neoforge-sounds-1.0.0)
+- [全部安装包与历史构建](artifacts/)
+- [实机录像与截图](media/)
 - [当前开发进度](progress.md)
 - [模组源码](modules/)
 
