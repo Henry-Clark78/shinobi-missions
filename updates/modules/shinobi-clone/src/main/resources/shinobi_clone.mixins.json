@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.shinobi.clone.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "RegistryAccess", "WheelStorage", "WheelNetwork", "WheelCommands", "WheelService",
+    "ProjectileGuard", "EchoGuard", "TeamGuard", "BlastGuard"
+  ],
+  "client": ["ClientSlots", "HudSlots", "FireSlots", "EyeSlots", "WheelScreen", "SealBar"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.shinobi.fire.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["RegistryAccess", "GreatFireballMixin", "FlightMixin"],
+  "client": ["GreatFireballRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.shinobi.amaterasu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["RegistryAccess", "WindupTimingMixin"],
+  "client": ["CastBarMixin", "EntityFireMixin", "ScreenFireMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

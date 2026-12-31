@@ -1,0 +1,18 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="shinobi_missions"
+version="1.1.0"
+displayName="忍者任务卷轴"
+description="分级忍者任务、击杀进度和奖励。"
+[[dependencies.shinobi_missions]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="BOTH"
+[[dependencies.shinobi_missions]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+side="BOTH"

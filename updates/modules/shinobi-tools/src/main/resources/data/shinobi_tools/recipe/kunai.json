@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["I", "S", "T"],
+  "key": {
+    "I": {"item": "minecraft:iron_ingot"},
+    "S": {"item": "minecraft:stick"},
+    "T": {"item": "minecraft:string"}
+  },
+  "result": {"id": "shinobi_tools:kunai", "count": 2}
+}

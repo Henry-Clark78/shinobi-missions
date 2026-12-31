@@ -1,0 +1,13 @@
+{
+  "item.shinobi_accessories.sharingan": "写轮眼",
+  "container.shinobi_accessories.title": "忍者饰品",
+  "button.shinobi_accessories.open": "饰品",
+  "button.shinobi_accessories.back": "返回背包",
+  "slot.shinobi_accessories.eye": "眼睛",
+  "slot.shinobi_accessories.empty": "未装备",
+  "slot.shinobi_accessories.hint": "放入写轮眼",
+  "slot.shinobi_accessories.invalid": "这里仅接受眼睛饰品",
+  "slot.shinobi_accessories.shift": "Shift + 单击快速装卸",
+  "slot.shinobi_accessories.held": "请先放下手中的物品",
+  "tooltip.shinobi_accessories.eye": "饰品栏位 · 眼睛"
+}

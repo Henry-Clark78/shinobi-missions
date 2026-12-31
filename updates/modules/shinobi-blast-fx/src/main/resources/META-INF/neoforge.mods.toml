@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="shinobi_blast_fx"
+version="1.0.0"
+displayName="火遁 · 爆风乱舞特效"
+description="爆风乱舞的客户端火焰旋涡，可随时切回原效果。"
+[[mixins]]
+config="shinobi_blast_fx.mixins.json"
+[[dependencies.shinobi_blast_fx]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="CLIENT"
+[[dependencies.shinobi_blast_fx]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+side="CLIENT"
+[[dependencies.shinobi_blast_fx]]
+modId="shinobijutsu"
+type="required"
+versionRange="[0.1.0]"
+ordering="AFTER"
+side="CLIENT"

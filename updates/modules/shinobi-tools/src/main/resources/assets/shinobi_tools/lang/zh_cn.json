@@ -1,0 +1,16 @@
+{
+  "item.shinobi_tools.shuriken": "手里剑",
+  "item.shinobi_tools.kunai": "苦无",
+  "entity.shinobi_tools.thrown_shuriken": "手里剑",
+  "entity.shinobi_tools.thrown_kunai": "苦无",
+  "tooltip.shinobi_tools.throw": "右键投掷  ·  %1$s 点伤害  ·  冷却 %2$s 秒",
+  "tooltip.shinobi_tools.pickup": "扎在方块上可走近拾回，命中实体后消耗",
+  "key.category.shinobi_tools": "忍具",
+  "key.shinobi_tools.raijin": "飞雷神之术",
+  "message.shinobi_tools.no_target": "视野内没有可用的苦无或标记",
+  "message.shinobi_tools.unsafe": "目标附近没有安全的传送位置",
+  "message.shinobi_tools.dismount": "请先离开坐骑或载具",
+  "tooltip.shinobi_tools.raijin": "飞雷神之术  ·  按 %s 瞬移至黄框目标",
+  "tooltip.shinobi_tools.mark": "插地或命中生物后显现白色轮廓，可隔墙瞬移",
+  "subtitles.shinobi_tools.flying_raijin": "飞雷神之术"
+}

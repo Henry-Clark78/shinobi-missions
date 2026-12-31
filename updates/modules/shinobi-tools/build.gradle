@@ -1,0 +1,54 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+group = 'dev.shinobi'
+version = '1.0.4'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.268'
+    mods {
+        shinobi_tools { sourceSet sourceSets.main }
+    }
+    runs {
+        client { client() }
+        server { server() }
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url = 'https://api.modrinth.com/maven'
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+dependencies {
+    // Only the client adapter links to Xaero. Never bundle the minimap.
+    def minimap = 'xaerominimap-neoforge-1.21.1-26.6.0.jar'
+    def local = [file("libs/$minimap"), file("../test1/mods/$minimap")].find { it.isFile() }
+    if (local != null) {
+        compileOnly files(local)
+    } else {
+        compileOnly 'maven.modrinth:1bokaNcj:irjR7dHk'
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+sourceSets {
+    flightChecks {
+        compileClasspath = sourceSets.main.output
+        runtimeClasspath = output + compileClasspath
+    }
+}
+tasks.register('checkCompass', JavaExec) {
+    group = 'verification'
+    description = 'Checks kunai bearings, screen positions and label separation.'
+    classpath = sourceSets.flightChecks.runtimeClasspath
+    mainClass = 'dev.shinobi.tools.client.BearingChecks'
+    enableAssertions = true
+    maxHeapSize = '96m'
+}
+tasks.named('check') { dependsOn 'checkCompass' }

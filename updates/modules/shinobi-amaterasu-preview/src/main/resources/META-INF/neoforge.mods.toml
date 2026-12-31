@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="shinobi_amaterasu"
+version="1.2.0"
+displayName="瞳术 · 天照"
+description="忍术轮盘扩展。视线所及，黑炎燃起。"
+[[mixins]]
+config="shinobi_amaterasu.mixins.json"
+[[dependencies.shinobi_amaterasu]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+side="BOTH"
+[[dependencies.shinobi_amaterasu]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+side="BOTH"
+[[dependencies.shinobi_amaterasu]]
+modId="shinobijutsu"
+type="required"
+versionRange="[0.1.0]"
+ordering="AFTER"
+side="BOTH"

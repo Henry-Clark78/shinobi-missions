@@ -1,0 +1,42 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+group = 'dev.shinobi'
+version = '1.0.0'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = '21.1.268'
+    mods {
+        shinobi_fire { sourceSet sourceSets.main }
+    }
+    runs {
+        client { client() }
+        server { server() }
+    }
+}
+
+repositories { mavenCentral() }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+dependencies {
+    compileOnly files('libs/shinobi-jutsu.jar', 'libs/shinobi-core.jar')
+}
+
+// Keep geometry checks independent of a running game and out of the mod JAR.
+sourceSets {
+    flightChecks {
+        compileClasspath = sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath = output + compileClasspath
+    }
+}
+tasks.register('checkFlight', JavaExec) {
+    group = 'verification'
+    description = 'Checks fireball growth, spreading trajectories and swept sphere contacts.'
+    classpath = sourceSets.flightChecks.runtimeClasspath
+    mainClass = 'dev.shinobi.fire.FlightChecks'
+    enableAssertions = true
+    maxHeapSize = '192m'
+}
+tasks.named('check') { dependsOn 'checkFlight' }

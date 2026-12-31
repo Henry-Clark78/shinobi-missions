@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="shinobi_accessories"
+version="1.0.0"
+displayName="忍者饰品"
+description="背包内的独立饰品栏，可装备写轮眼。"
+
+
+[[dependencies.shinobi_accessories]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.shinobi_accessories]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="AFTER"
+side="BOTH"

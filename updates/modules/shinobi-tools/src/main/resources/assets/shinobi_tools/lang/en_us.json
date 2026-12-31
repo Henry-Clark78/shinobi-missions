@@ -1,0 +1,16 @@
+{
+  "item.shinobi_tools.shuriken": "Shuriken",
+  "item.shinobi_tools.kunai": "Kunai",
+  "entity.shinobi_tools.thrown_shuriken": "Shuriken",
+  "entity.shinobi_tools.thrown_kunai": "Kunai",
+  "tooltip.shinobi_tools.throw": "Right-click to throw  ·  %1$s damage  ·  %2$s s cooldown",
+  "tooltip.shinobi_tools.pickup": "Walk up to retrieve from a block. Consumed on entity impact.",
+  "key.category.shinobi_tools": "Ninja Tools",
+  "key.shinobi_tools.raijin": "Flying Raijin",
+  "message.shinobi_tools.no_target": "Face one of your kunai or marked targets",
+  "message.shinobi_tools.unsafe": "No safe arrival space by this target",
+  "message.shinobi_tools.dismount": "Dismount to use Flying Raijin",
+  "tooltip.shinobi_tools.raijin": "Flying Raijin  ·  Press %s to warp to the yellow frame",
+  "tooltip.shinobi_tools.mark": "Lodged kunai and marked creatures can be reached through walls",
+  "subtitles.shinobi_tools.flying_raijin": "Flying Raijin"
+}

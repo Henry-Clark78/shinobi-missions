@@ -1,0 +1,13 @@
+{
+  "item.shinobi_accessories.sharingan": "Sharingan",
+  "container.shinobi_accessories.title": "Accessories",
+  "button.shinobi_accessories.open": "Gear",
+  "button.shinobi_accessories.back": "Back to inventory",
+  "slot.shinobi_accessories.eye": "Eyes",
+  "slot.shinobi_accessories.empty": "Empty",
+  "slot.shinobi_accessories.hint": "Place a Sharingan here",
+  "slot.shinobi_accessories.invalid": "Only eye accessories fit here",
+  "slot.shinobi_accessories.shift": "Shift-click to move",
+  "slot.shinobi_accessories.held": "Put down the held item first",
+  "tooltip.shinobi_accessories.eye": "Accessory slot · Eyes"
+}

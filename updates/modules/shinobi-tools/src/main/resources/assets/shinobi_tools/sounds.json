@@ -1,0 +1,10 @@
+{
+  "flying_raijin": {
+    "subtitle": "subtitles.shinobi_tools.flying_raijin",
+    "sounds": [
+      "shinobi_tools:raijin_1",
+      "shinobi_tools:raijin_2",
+      "shinobi_tools:raijin_3"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.shinobi.motion.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["HandSealMixin"],
+  "client": ["PlayerPoseMixin", "RunningOptionMixin", "KneeMixin", "SummonView", "SummonFacing"],
+  "injectors": { "defaultRequire": 1 }
+}

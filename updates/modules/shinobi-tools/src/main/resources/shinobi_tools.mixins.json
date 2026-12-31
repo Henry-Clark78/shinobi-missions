@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.shinobi.tools.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["LocalGlow", "WhiteOutline"],
+  "injectors": { "defaultRequire": 1 }
+}

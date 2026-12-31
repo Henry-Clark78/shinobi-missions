@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="shinobi_tools"
+version="1.0.4"
+displayName="忍具 · 手里剑与苦无"
+description="右键投掷忍具，使用飞雷神之术瞬移到视野内的苦无旁。"
+
+[[mixins]]
+config="shinobi_tools.mixins.json"
+
+[[dependencies.shinobi_tools]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.shinobi_tools]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268,21.2)"
+ordering="AFTER"
+side="BOTH"

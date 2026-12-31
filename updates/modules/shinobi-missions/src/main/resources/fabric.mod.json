@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "shinobi_missions",
+  "version": "${version}",
+  "name": "忍者任务卷轴 | Shinobi Missions",
+  "description": "领取 D 至 S 级讨伐任务，记录个人进度，领取经验和任务积分。",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.shinobi.missions.ShinobiMissions"],
+    "client": ["dev.shinobi.missions.client.MissionsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": ">=0.141.0"
+  }
+}

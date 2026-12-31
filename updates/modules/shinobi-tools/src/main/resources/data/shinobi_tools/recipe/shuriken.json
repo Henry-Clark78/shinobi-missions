@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" # ", "# #", " # "],
+  "key": {"#": {"item": "minecraft:iron_nugget"}},
+  "result": {"id": "shinobi_tools:shuriken", "count": 2}
+}
